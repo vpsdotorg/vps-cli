@@ -3,12 +3,28 @@ requires = ["setuptools>=68.0", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "vps-cli"
+name = "vpsdotorg"
 version = "0.1.0"
-description = "Deploy apps to VPS.org servers"
+description = "Deploy apps to VPS.org servers — no Docker required"
+readme = "README.md"
 requires-python = ">=3.9"
 license = {text = "MIT"}
 authors = [{name = "VPS.org", email = "hello@vps.org"}]
+keywords = ["vps", "deploy", "deployment", "cli", "hosting"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Software Development :: Build Tools",
+    "Topic :: System :: Systems Administration",
+]
 dependencies = [
     "click>=8.0",
     "requests>=2.28",
@@ -21,3 +37,5 @@ vps = "vps_cli.cli:main"
 [project.urls]
 Homepage = "https://vps.org"
 Documentation = "https://vps.org/docs/"
+Repository = "https://github.com/vpsdotorg/vps-cli"
+Issues = "https://github.com/vpsdotorg/vps-cli/issues"
